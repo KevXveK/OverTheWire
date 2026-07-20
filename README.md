@@ -1,4 +1,4 @@
-# OverTheWire — Junior Red Team Notes
+# OverTheWire
 
 Personal practice log across [OverTheWire](https://overthewire.org/) wargames. Using this as a small portfolio — not a full writeup dump, just short, honest notes on what each challenge asked, how I solved it, and what it taught me. The point is showing the habits (careful enumeration, not guessing, writing things down) rather than just listing answers.
 
