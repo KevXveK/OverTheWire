@@ -76,3 +76,19 @@ The one that actually took effort. A hexdump wrapped in multiple layers of compr
 - [x] Level 11 → 12
 - [x] Level 12 → 13
 - [ ] Level 13 → 14 — up next
+
+## Flags encrypted with base64 
+
+Nnkya3dud0s2Z3Jndnd2cHZMYWEyVDFjcEZFS09oTlIK
+UEs4ZllMWmcyaG5IU3o4M3BsQkwxaUVQS2REM1FUb0IK
+N1paMkxGcnlrUDJ6RXl2Qmw0bTNjbGNMN3RHWUpQTUUK
+eHpUWHExckRKUVZWQXpkdjVjSHExVFF5dFRXdWZBTXEK
+NkM3aDlHRDhNNmFpNW5yN3dvMVJvbnJ6RmpqOXlJckcK
+cFhhMjZ4aE1XYUMyU3ZEb3RBNHI5RWdaa3VsT2VTQlcK
+Qm1ubnZmODJLelFsZnhnQUkyZDF6WWJyMXU5cHIzRTMK
+VlIxbGpNYXljaUZ4Ym5Vb2t1UW1KRnc2UUM5Vkt0dWIK
+RWptT1N2dUF1N3NHQUhxSFZjQkRQaXJSZTlUMDNreGwK
+QjBzMmtobWJUOXUwZ2VLdU9vVkdXM0paS2huZEUzQkcK
+cFlmT1k2SHdVc0RqNXJMOVV2eWhVN01DbXY4dk41Um8K
+R1JPb3pXUE84UXlOMG1HcmpVa0lEMFdDWWtaaVF4ck4K
+
