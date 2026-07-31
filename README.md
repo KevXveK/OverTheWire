@@ -8,7 +8,6 @@ Solved levels record their password/flag as proof-of-work — these are public, 
 
 | Wargame | Status | Notes |
 |---------|--------|-------|
-| [Bandit](bandit/README.md) | Levels 0–13 done | Linux/SSH fundamentals — filesystem, permissions, filtering, encodings, compression |
 | [Krypton](krypton/README.md) | Levels 0–2 done, 3 in progress | Classic crypto — encodings, ciphers, moving toward frequency analysis |
 | [Natas](natas/README.md) | Levels 0–5 done | Basic web app pentesting — source leaks, exposed directories, header trust |
 
@@ -18,13 +17,6 @@ Each wargame folder is self-contained: a `README.md` with an overview and level 
 
 ```
 .
-├── bandit/
-│   ├── README.md
-│   ├── NOTES.md
-│   └── levels/
-│       ├── level0.md
-│       ├── ...
-│       └── level12.md
 ├── krypton/
 │   ├── README.md
 │   ├── NOTES.md
